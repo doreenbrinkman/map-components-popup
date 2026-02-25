@@ -1,0 +1,22 @@
+#root,
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+
+calcite-panel {
+  width: 300px;
+}
+
+.app-container {
+  height: 100%;
+  position: relative;
+}
+
+.map-controls {
+  position: absolute;
+  right: 12px;
+  top: 12px;
+  z-index: 10;
+}
